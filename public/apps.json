@@ -1,0 +1,272 @@
+[
+  {
+    "image": "https://i.ibb.co/9TNXQ3X/app1.png",
+    "title": "TaskMaster Pro",
+    "companyName": "NextGen Apps",
+    "id": 1,
+    "description": "Boost your productivity with smart task management, reminders, and analytics.",
+    "size": 42,
+    "reviews": 12890,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 520 },
+      { "name": "3 star", "count": 1180 },
+      { "name": "4 star", "count": 2890 },
+      { "name": "5 star", "count": 7950 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/bLm7drH/app2.png",
+    "title": "FitLife Tracker",
+    "companyName": "HealthSync Ltd.",
+    "id": 2,
+    "description": "Track workouts, calories, and sleep effortlessly with AI-based insights.",
+    "size": 55,
+    "reviews": 9540,
+    "ratingAvg": 4.4,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 640 },
+      { "name": "3 star", "count": 1010 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 5070 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/RQ2LRs5/app3.png",
+    "title": "PhotoPix Editor",
+    "companyName": "Lensify Studios",
+    "id": 3,
+    "description": "Powerful yet easy photo editing app with filters, AI retouch, and HD export.",
+    "size": 63,
+    "reviews": 20450,
+    "ratingAvg": 4.7,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 740 },
+      { "name": "3 star", "count": 1250 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 14860 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/pQG6qTT/app4.png",
+    "title": "TravelGo Explorer",
+    "companyName": "SkyBound Labs",
+    "id": 4,
+    "description": "Find and plan the best trips with personalized route and destination suggestions.",
+    "size": 49,
+    "reviews": 7890,
+    "ratingAvg": 4.3,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 380 },
+      { "name": "2 star", "count": 590 },
+      { "name": "3 star", "count": 960 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 3960 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/hy4fpkS/app5.png",
+    "title": "NoteEase",
+    "companyName": "Digital Hive",
+    "id": 5,
+    "description": "Smart note-taking app with cloud sync, handwriting, and dark mode.",
+    "size": 35,
+    "reviews": 6320,
+    "ratingAvg": 4.5,
+    "downloads": 700000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 460 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 1900 },
+      { "name": "5 star", "count": 2870 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/LNb5DrP/app6.png",
+    "title": "FinTrack Wallet",
+    "companyName": "SmartFinance Co.",
+    "id": 6,
+    "description": "Manage expenses, set budgets, and analyze spending patterns securely.",
+    "size": 58,
+    "reviews": 11000,
+    "ratingAvg": 4.8,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 390 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 6860 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/fvbsdkj/app7.png",
+    "title": "StudyMate",
+    "companyName": "EduNext Solutions",
+    "id": 7,
+    "description": "Interactive study planner and flashcard system designed for students.",
+    "size": 41,
+    "reviews": 8650,
+    "ratingAvg": 4.2,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 670 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2300 },
+      { "name": "5 star", "count": 3980 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/2WjMKfZ/app8.png",
+    "title": "RecipeMaster",
+    "companyName": "TastyHub",
+    "id": 8,
+    "description": "Discover recipes, plan meals, and generate shopping lists automatically.",
+    "size": 52,
+    "reviews": 9400,
+    "ratingAvg": 4.6,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 2300 },
+      { "name": "5 star", "count": 5240 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/S7hxnBL/app9.png",
+    "title": "Weatherly",
+    "companyName": "ClimaSoft",
+    "id": 9,
+    "description": "Accurate weather forecasts, live radar, and alerts in real-time.",
+    "size": 46,
+    "reviews": 11800,
+    "ratingAvg": 4.7,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 320 },
+      { "name": "2 star", "count": 410 },
+      { "name": "3 star", "count": 980 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 7490 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/D17HvWD/app10.png",
+    "title": "SoundFlow",
+    "companyName": "WaveBeat Music",
+    "id": 10,
+    "description": "Stream millions of songs ad-free and create your personalized playlists.",
+    "size": 75,
+    "reviews": 22100,
+    "ratingAvg": 4.9,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 650 },
+      { "name": "3 star", "count": 1150 },
+      { "name": "4 star", "count": 3400 },
+      { "name": "5 star", "count": 16500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Jrj8n9d/app11.png",
+    "title": "MindEase",
+    "companyName": "CalmLabs",
+    "id": 11,
+    "description": "Meditation and sleep aid app with peaceful sounds and guided sessions.",
+    "size": 60,
+    "reviews": 15200,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 480 },
+      { "name": "3 star", "count": 920 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 11120 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/h8hLnzW/app12.png",
+    "title": "LanguaLearn",
+    "companyName": "LingoWorld",
+    "id": 12,
+    "description": "Learn new languages fast with speech recognition and AI flashcards.",
+    "size": 59,
+    "reviews": 10100,
+    "ratingAvg": 4.5,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 330 },
+      { "name": "2 star", "count": 580 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 5490 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/fx2WCHm/app13.png",
+    "title": "CryptoWatch",
+    "companyName": "BlockView Tech",
+    "id": 13,
+    "description": "Track cryptocurrency prices, set alerts, and manage your portfolio easily.",
+    "size": 67,
+    "reviews": 8800,
+    "ratingAvg": 4.1,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 950 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 3150 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Z6RwRHY/app14.png",
+    "title": "QuickScan",
+    "companyName": "PixelSoft",
+    "id": 14,
+    "description": "Fast document scanner with OCR, PDF converter, and cloud sync support.",
+    "size": 38,
+    "reviews": 9700,
+    "ratingAvg": 4.6,
+    "downloads": 890000,
+    "ratings": [
+      { "name": "1 star", "count": 270 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 5580 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5LbMhyJ/app15.png",
+    "title": "GameZone",
+    "companyName": "FunCore Studios",
+    "id": 15,
+    "description": "A gaming hub with trending mini-games, leaderboards, and rewards.",
+    "size": 95,
+    "reviews": 30800,
+    "ratingAvg": 4.9,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 20700 }
+    ]
+  }
+]
