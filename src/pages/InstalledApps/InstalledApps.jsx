@@ -5,6 +5,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 const InstalledApps = () => {
   const [installedApps, setInstalledApps] = useState([]);
+  const [sortType, setSortType] = useState("");
 
   useEffect(() => {
     setInstalledApps(getStoredApps());
@@ -13,6 +14,19 @@ const InstalledApps = () => {
   const handleUninstall = (id) => {
     removeFromStored(id);
     setInstalledApps((prev) => prev.filter((app) => app.id !== id));
+  };
+
+  const handleSort = (type) => {
+    let sortedApps = [...installedApps];
+
+    if (type === "name") {
+      sortedApps.sort((a, b) => a.title.localeCompare(b.title));
+    } else if (type === "size") {
+      sortedApps.sort((a, b) => a.size - b.size);
+    }
+
+    setInstalledApps(sortedApps);
+    setSortType(type);
   };
 
   if (installedApps.length === 0) {
@@ -32,38 +46,67 @@ const InstalledApps = () => {
       <p className="text-center text-lg text-[rgba(0,0,0,0.5)]">
         Explore All Trending Apps on the Market developed by us
       </p>
+
+      <div className="my-4 flex justify-between items-center">
+        <p className="font-bold text-lg">{installedApps.length} Apps Found</p>
+        <div className="dropdown dropdown-start">
+          <div
+            tabIndex={0}
+            role="button"
+            className="btn m-1 bg-white text-black border border-gray-300 shadow-sm">
+            {sortType
+              ? `Sorted by ${sortType === "name" ? "Name" : "Size"} ⬇️`
+              : "Sort Apps ⬇️"}
+          </div>
+          <ul
+            tabIndex={0}
+            className="dropdown-content bg-white rounded-box z-1 w-full p-2 shadow-sm cursor-pointer border border-gray-200">
+            <li
+              className="p-2 hover:bg-gray-100"
+              onClick={() => handleSort("size")}>
+              Sort by Size
+            </li>
+            <li
+              className="p-2 hover:bg-gray-100"
+              onClick={() => handleSort("name")}>
+              Sort by Name
+            </li>
+          </ul>
+        </div>
+      </div>
+
       <div className="my-3">
         {installedApps.map((app) => (
           <div
             key={app.id}
-            className="p-4 rounded-lg shadow-lg flex items-center justify-between bg-white mb-3">
-            <div className="flex gap-4">
-              <div>
-                <img className="w-24 h-20 rounded-lg" src={app.image} alt="" />
-              </div>
+            className="p-3 rounded-lg shadow-lg flex items-center justify-between bg-white mb-3 border-gray-200 border">
+            <div className="flex gap-4 items-center">
+              <img className="w-24 h-20 rounded-lg" src={app.image} alt="" />
               <div>
                 <h1 className="font-medium text-xl mb-2">
                   {app.title} : {app.description}
                 </h1>
                 <div className="flex justify-start gap-5">
-                  <div className="flex items-center justify-center gap-1">
+                  <div className="flex items-center gap-1">
                     <img
                       className="w-4 h-4"
                       src="/src/assets/icon-downloads.png"
                       alt=""
                     />
-                    <p className="text-md">{app.downloads / 100000}M</p>
+                    <p className="text-md text-green-600">
+                      {app.downloads / 100000}M
+                    </p>
                   </div>
-                  <div className="flex items-center justify-center gap-1">
+                  <div className="flex items-center gap-1">
                     <img
                       className="w-4 h-4"
                       src="/src/assets/icon-ratings.png"
                       alt=""
                     />
-                    <p className=" text-md">{app.ratingAvg}</p>
+                    <p className="text-orange-400 text-md">{app.ratingAvg}</p>
                   </div>
-                  <div className="flex items-center justify-center gap-1">
-                    <p className=" text-md">{app.size}MB</p>
+                  <div className="flex items-center gap-1">
+                    <p className="text-gray-500 text-md">{app.size}MB</p>
                   </div>
                 </div>
               </div>
