@@ -6,7 +6,7 @@ import ErrorPage from "../pages/ErrorPage/ErrorPage";
 import Home from "../pages/Home/Home";
 import AllApps from "../pages/AllApps/AllApps";
 import AppDetails from "../pages/AppDetails/AppDetails";
-// import Appps from "../pages/Appps/Appps";
+import InstalledApps from "../pages/InstalledApps/InstalledApps";
 
 export const router = createBrowserRouter([
   {
@@ -17,17 +17,21 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
-        path: "./",
+        path: "/",
         loader: () => fetch("apps.json"),
         Component: Home,
       },
       {
-        path: "./appdetails/:id",
+        path: "/installed",
+        Component: InstalledApps,
+      },
+      {
+        path: "/appdetails/:id",
         loader: () => fetch("apps.json"),
         Component: AppDetails,
       },
       {
-        path: "./allapps",
+        path: "/allapps",
         loader: () => fetch("apps.json"),
         Component: AllApps,
       },

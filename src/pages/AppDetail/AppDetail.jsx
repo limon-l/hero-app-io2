@@ -1,11 +1,28 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { addToStored, getStoredApps } from "../../utility/addToList";
+import { ToastContainer } from "react-toastify";
 
 function AppDetail({ app }) {
+  const [installed, setInstalled] = useState(false);
   const [hovered, setHovered] = useState(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
 
+  useEffect(() => {
+    const installedApps = getStoredApps();
+    const isInstalled = installedApps.some((a) => a.id === app.id);
+    setInstalled(isInstalled);
+  }, [app.id]);
+
+  const handleInstall = () => {
+    if (!installed) {
+      addToStored(app);
+      setInstalled(true);
+    }
+  };
+
   return (
     <div>
+      <ToastContainer position="top-right" autoClose={1500} />
       <div className="flex flex-col md:flex-row gap-6 items-center border-b pb-6">
         <img
           src={app.image}
@@ -46,8 +63,15 @@ function AppDetail({ app }) {
             </div>
           </div>
 
-          <button className="mt-4 bg-green-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition">
-            Install Now ({app.size} MB)
+          <button
+            onClick={handleInstall}
+            disabled={installed}
+            className={`mt-4 px-6 py-2 rounded-lg font-semibold transition cursor-pointer ${
+              installed
+                ? "bg-gray-400 text-white cursor-not-allowed"
+                : "bg-green-500 hover:bg-green-600 text-white"
+            }`}>
+            {installed ? "Installed" : `Install Now (${app.size} MB)`}
           </button>
         </div>
       </div>
