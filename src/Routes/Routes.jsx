@@ -13,20 +13,21 @@ export const router = createBrowserRouter([
     path: "/",
     Component: Root,
     errorElement: <ErrorPage></ErrorPage>,
+    hydrateFallbackElement: <p>Loading Data...</p>,
     children: [
       {
         index: true,
-        path: "/",
+        path: "./",
         loader: () => fetch("apps.json"),
         Component: Home,
       },
       {
-        path: "/appdetails/:id",
+        path: "./appdetails/:id",
         loader: () => fetch("apps.json"),
         Component: AppDetails,
       },
       {
-        path: "/allapps",
+        path: "./allapps",
         loader: () => fetch("apps.json"),
         Component: AllApps,
       },
