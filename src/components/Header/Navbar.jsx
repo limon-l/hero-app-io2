@@ -1,6 +1,21 @@
 import React from "react";
+import { Link } from "react-router";
 
 const Navbar = () => {
+  const links = (
+    <>
+      <Link to="/">
+        <li>Home</li>
+      </Link>
+      <Link to="/allapps">
+        <li>Apps</li>
+      </Link>
+      <Link to="/">
+        <li>Installation</li>
+      </Link>
+    </>
+  );
+
   return (
     <div className="shadow-md">
       <div className="navbar max-w-[1200px] mx-auto py-3">
@@ -25,15 +40,7 @@ const Navbar = () => {
             <ul
               tabIndex={0}
               className="menu menu-sm dropdown-content rounded-box z-1 mt-3 w-52 p-2 shadow">
-              <li>
-                <a>Home</a>
-              </li>
-              <li>
-                <a>Apps</a>
-              </li>
-              <li>
-                <a>Installation</a>
-              </li>
+              {links}
             </ul>
           </div>
           <div className="flex gap-2 items-center">
@@ -49,20 +56,13 @@ const Navbar = () => {
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu gap-8 menu-horizontal px-1 text-black text-base font-medium">
-            <li>
-              <a>Home</a>
-            </li>
-            <li>
-              <a>Apps</a>
-            </li>
-
-            <li>
-              <a>Installation</a>
-            </li>
+            {links}
           </ul>
         </div>
         <div className="navbar-end ">
-          <a className="btn border-0 bg-gradient-to-br from-[#632EE3] to-[#9F62F2]">
+          <a
+            href="https://github.com/limon-l"
+            className="btn border-0 bg-gradient-to-br from-[#632EE3] to-[#9F62F2]">
             <i class="fa-brands fa-github mx-1"></i>Contribute
           </a>
         </div>

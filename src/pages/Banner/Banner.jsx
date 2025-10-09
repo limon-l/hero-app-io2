@@ -4,7 +4,7 @@ const Banner = () => {
   return (
     <div className="mb-20 bg-gradient-to-br from-[#632EE3] to-[#9F62F2]">
       <div className="max-w-[1200px] mx-auto text-center text-white p-20">
-        <h1 className="text-5xl font-bold ">
+        <h1 className="text-5xl font-bold">
           Trusted by Millions, Built for You
         </h1>
         <div className="flex justify-center items-center gap-6">
