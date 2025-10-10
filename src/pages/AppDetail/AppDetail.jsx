@@ -17,7 +17,7 @@ const RatingsTooltip = ({ active, payload, label }) => {
   const value = payload[0]?.value;
   return (
     <div className="px-3 py-1.5 rounded-md bg-black text-white text-sm shadow">
-      {label} — {Number(value).toLocaleString()}
+      {label} — {Number(value)}
     </div>
   );
 };
@@ -105,9 +105,7 @@ function AppDetail({ app }) {
                 alt="Downloads"
               />
               <p className="text-gray-500 text-sm my-2">Downloads</p>
-              <p className="font-bold text-lg">
-                {app.downloads.toLocaleString()}
-              </p>
+              <p className="font-bold text-lg">{app.downloads / 100000}M</p>
             </div>
 
             <div className="text-center md:text-left">
@@ -127,9 +125,7 @@ function AppDetail({ app }) {
                 alt="Total reviews"
               />
               <p className="text-gray-500 text-sm my-2">Total Reviews</p>
-              <p className="font-bold text-lg">
-                {app.reviews.toLocaleString()}
-              </p>
+              <p className="font-bold text-lg">{app.reviews / 1000}K</p>
             </div>
           </div>
 

@@ -8,6 +8,7 @@ It is designed following best UI/UX practices and works smoothly across all devi
 ## 🌐 Live Demo
 
 🔗 [Deployed Link (Netlify)](______)
+🔗 [Deployed Link (Github)](https://limon-l.github.io/hero-app-io2/)
 
 ## 🧭 Navigation
 
@@ -33,7 +34,7 @@ It is designed following best UI/UX practices and works smoothly across all devi
 
 ### JSON Data
 
-Created a `apps.json` file containing **15 app objects** with:
+Created a `apps.json` file containing **35 app objects** with:
 
 ```json
 {

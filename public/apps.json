@@ -283,5 +283,386 @@
       { "name": "4 star", "count": 5000 },
       { "name": "5 star", "count": 9500 }
     ]
+  },
+
+  {
+    "id": 16,
+    "image": "https://source.unsplash.com/1200x800/?travel,app,planner&sig=16",
+    "title": "Trip Planner",
+    "companyName": "Wanderly Labs",
+    "description": "Plan trips",
+    "longDescription": "Trip Planner helps you build itineraries, manage bookings, and discover sights with offline maps. Share plans with friends and keep all confirmations in one place.",
+    "size": 48,
+    "reviews": 17650,
+    "ratingAvg": 4.6,
+    "downloads": 610000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 12100 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://source.unsplash.com/1200x800/?photo,editing,app&sig=17",
+    "title": "Photo Editor Pro",
+    "companyName": "PixelForge",
+    "description": "Edit like a pro",
+    "longDescription": "Photo Editor Pro offers AI-enhanced filters, background removal, and one-tap retouching tools. Export in high quality for social media or print.",
+    "size": 58,
+    "reviews": 20900,
+    "ratingAvg": 4.7,
+    "downloads": 830000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5800 },
+      { "name": "5 star", "count": 10800 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://source.unsplash.com/1200x800/?music,app,streaming&sig=18",
+    "title": "Music Streamer",
+    "companyName": "WaveSound",
+    "description": "Stream millions",
+    "longDescription": "Music Streamer gives you high-fidelity audio, curated playlists, and offline downloads. Discover new artists with daily mixes and radio.",
+    "size": 60,
+    "reviews": 32100,
+    "ratingAvg": 4.7,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1600 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 7600 },
+      { "name": "5 star", "count": 19800 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://source.unsplash.com/1200x800/?weather,app,forecast&sig=19",
+    "title": "Weather Now",
+    "companyName": "ClimaSoft",
+    "description": "Accurate forecasts",
+    "longDescription": "Weather Now provides hyperlocal forecasts, severe weather alerts, and beautiful radar maps. Get minute‑by‑minute rain predictions on the go.",
+    "size": 34,
+    "reviews": 14200,
+    "ratingAvg": 4.4,
+    "downloads": 540000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 6200 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://source.unsplash.com/1200x800/?recipe,app,cooking&sig=20",
+    "title": "Recipe Box",
+    "companyName": "Cookcraft",
+    "description": "Save and cook",
+    "longDescription": "Recipe Box stores your favorite recipes, generates grocery lists, and provides step-by-step cooking timers with voice guidance.",
+    "size": 44,
+    "reviews": 12950,
+    "ratingAvg": 4.5,
+    "downloads": 460000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 5850 }
+    ]
+  },
+  {
+    "id": 21,
+    "image": "https://source.unsplash.com/1200x800/?flashcards,study,app&sig=21",
+    "title": "Study Flashcards",
+    "companyName": "QuizKit",
+    "description": "Remember faster",
+    "longDescription": "Study Flashcards uses spaced repetition and smart decks. Import sets, track recall, and practice hands‑free with audio prompts.",
+    "size": 32,
+    "reviews": 15200,
+    "ratingAvg": 4.6,
+    "downloads": 580000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "id": 22,
+    "image": "https://source.unsplash.com/1200x800/?news,app,feed&sig=22",
+    "title": "News Digest",
+    "companyName": "Briefly Media",
+    "description": "Smart summaries",
+    "longDescription": "News Digest condenses world news into bite‑sized, bias‑aware summaries. Customize topics, regions, and get offline reading.",
+    "size": 37,
+    "reviews": 11800,
+    "ratingAvg": 4.3,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "id": 23,
+    "image": "https://source.unsplash.com/1200x800/?language,learning,app&sig=23",
+    "title": "Language Tutor",
+    "companyName": "Polylingo",
+    "description": "Practice speaking",
+    "longDescription": "Language Tutor offers interactive dialogues, grammar tips, and speech recognition. Set daily goals and earn badges as you progress.",
+    "size": 57,
+    "reviews": 17300,
+    "ratingAvg": 4.7,
+    "downloads": 760000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 10500 }
+    ]
+  },
+  {
+    "id": 24,
+    "image": "https://source.unsplash.com/1200x800/?crypto,app,chart&sig=24",
+    "title": "Crypto Tracker",
+    "companyName": "BlockBeam",
+    "description": "Track coins",
+    "longDescription": "Crypto Tracker delivers live prices, gas fees, and portfolio analytics with alerts. Connect exchanges and wallets securely.",
+    "size": 46,
+    "reviews": 16250,
+    "ratingAvg": 4.4,
+    "downloads": 680000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 7050 }
+    ]
+  },
+  {
+    "id": 25,
+    "image": "https://source.unsplash.com/1200x800/?stocks,finance,app&sig=25",
+    "title": "Stock Watch",
+    "companyName": "Bulls&Bears",
+    "description": "Markets at a glance",
+    "longDescription": "Stock Watch provides real‑time quotes, earnings calendars, and watchlists. Create alerts with technical signals and news catalysts.",
+    "size": 53,
+    "reviews": 19000,
+    "ratingAvg": 4.5,
+    "downloads": 720000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 9200 }
+    ]
+  },
+  {
+    "id": 26,
+    "image": "https://source.unsplash.com/1200x800/?running,fitness,app&sig=26",
+    "title": "Route Runner",
+    "companyName": "StrideWorks",
+    "description": "Map your runs",
+    "longDescription": "Route Runner tracks pace, cadence, and routes with GPS. Set intervals, race your past runs, and sync with your smartwatch.",
+    "size": 50,
+    "reviews": 21400,
+    "ratingAvg": 4.6,
+    "downloads": 810000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 11200 }
+    ]
+  },
+  {
+    "id": 27,
+    "image": "https://source.unsplash.com/1200x800/?podcast,app,player&sig=27",
+    "title": "Podcast Player",
+    "companyName": "CastLoop",
+    "description": "Listen smarter",
+    "longDescription": "Podcast Player features smart speed, silence trimming, and chapter navigation. Create queues and sync listening progress across devices.",
+    "size": 43,
+    "reviews": 13700,
+    "ratingAvg": 4.5,
+    "downloads": 470000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 6400 }
+    ]
+  },
+  {
+    "id": 28,
+    "image": "https://source.unsplash.com/1200x800/?habit,tracker,app&sig=28",
+    "title": "Habit Coach",
+    "companyName": "Formify",
+    "description": "Coach your routine",
+    "longDescription": "Habit Coach builds routines with streaks, reminders, and habit stacking. Analyze trends and stay consistent with accountability groups.",
+    "size": 39,
+    "reviews": 15600,
+    "ratingAvg": 4.6,
+    "downloads": 590000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4900 },
+      { "name": "5 star", "count": 9500 }
+    ]
+  },
+  {
+    "id": 29,
+    "image": "https://source.unsplash.com/1200x800/?nutrition,food,app&sig=29",
+    "title": "Mindful Eating",
+    "companyName": "NutriMind",
+    "description": "Eat with intention",
+    "longDescription": "Mindful Eating logs meals, tracks macros, and provides gentle prompts to slow down, savor, and build healthy habits around food.",
+    "size": 42,
+    "reviews": 12400,
+    "ratingAvg": 4.4,
+    "downloads": 430000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 5300 }
+    ]
+  },
+  {
+    "id": 30,
+    "image": "https://source.unsplash.com/1200x800/?books,notes,app&sig=30",
+    "title": "Book Notes",
+    "companyName": "Leaf&Lens",
+    "description": "Remember what you read",
+    "longDescription": "Book Notes lets you capture highlights, summaries, and quotes. Turn your reading into spaced‑repetition cards and share annotations.",
+    "size": 40,
+    "reviews": 11100,
+    "ratingAvg": 4.3,
+    "downloads": 360000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "id": 31,
+    "image": "https://source.unsplash.com/1200x800/?kanban,project,app&sig=31",
+    "title": "Kanban Flow",
+    "companyName": "Boardify",
+    "description": "Visual project boards",
+    "longDescription": "Kanban Flow organizes tasks into lanes with WIP limits, due dates, and swimlanes. Collaborate in real‑time with comments and mentions.",
+    "size": 54,
+    "reviews": 18500,
+    "ratingAvg": 4.6,
+    "downloads": 710000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 9700 }
+    ]
+  },
+  {
+    "id": 32,
+    "image": "https://source.unsplash.com/1200x800/?fitness,tracker,app&sig=32",
+    "title": "Fit Progress",
+    "companyName": "MotionLabs",
+    "description": "Track workouts",
+    "longDescription": "Fit Progress logs lifts, sets, and runs with automatic PR detection. Analyze progress charts and plan deloads to avoid plateaus.",
+    "size": 63,
+    "reviews": 20400,
+    "ratingAvg": 4.7,
+    "downloads": 820000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 10700 }
+    ]
+  },
+  {
+    "id": 33,
+    "image": "https://source.unsplash.com/1200x800/?pet,dog,cat,app&sig=33",
+    "title": "Pet Care",
+    "companyName": "PawPrint",
+    "description": "Care for pets",
+    "longDescription": "Pet Care manages vet visits, medications, and feeding schedules. Share care tasks with family members and get reminders.",
+    "size": 35,
+    "reviews": 9800,
+    "ratingAvg": 4.4,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3300 },
+      { "name": "5 star", "count": 4000 }
+    ]
+  },
+  {
+    "id": 34,
+    "image": "https://source.unsplash.com/1200x800/?baby,sleep,app&sig=34",
+    "title": "Baby Sleep",
+    "companyName": "Lullaby Labs",
+    "description": "Gentle sleep aid",
+    "longDescription": "Baby Sleep combines soothing sounds, smart schedules, and sleep tracking to help little ones rest better and longer.",
+    "size": 38,
+    "reviews": 10400,
+    "ratingAvg": 4.5,
+    "downloads": 340000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 5100 }
+    ]
+  },
+  {
+    "id": 35,
+    "image": "https://source.unsplash.com/1200x800/?car,maintenance,app&sig=35",
+    "title": "Auto Care",
+    "companyName": "DriveSmart",
+    "description": "Maintain your car",
+    "longDescription": "Auto Care tracks services, tire rotations, and fuel economy. Get reminders before maintenance is due and keep all records in one place.",
+    "size": 47,
+    "reviews": 12500,
+    "ratingAvg": 4.3,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 5200 }
+    ]
   }
 ]
