@@ -5,10 +5,11 @@ import "react-toastify/dist/ReactToastify.css";
 
 const InstalledApps = () => {
   const [installedApps, setInstalledApps] = useState([]);
-  const [sortType, setSortType] = useState("");
-
+  const [sortType, setSortType] = useState("size");
   useEffect(() => {
-    setInstalledApps(getStoredApps());
+    const apps = getStoredApps();
+    const sortedBySize = [...apps].sort((a, b) => a.size - b.size);
+    setInstalledApps(sortedBySize);
   }, []);
 
   const handleUninstall = (id) => {
@@ -19,9 +20,9 @@ const InstalledApps = () => {
   const handleSort = (type) => {
     let sortedApps = [...installedApps];
 
-    if (type === "name") {
-      sortedApps.sort((a, b) => a.title.localeCompare(b.title));
-    } else if (type === "size") {
+    if (type === "size-high") {
+      sortedApps.sort((a, b) => b.size - a.size);
+    } else if (type === "size-low") {
       sortedApps.sort((a, b) => a.size - b.size);
     }
 
@@ -53,23 +54,21 @@ const InstalledApps = () => {
           <div
             tabIndex={0}
             role="button"
-            className="btn m-1 bg-white text-black border border-gray-300 shadow-sm">
-            {sortType
-              ? `Sorted by ${sortType === "name" ? "Name" : "Size"} ⬇️`
-              : "Sort Apps ⬇️"}
+            className="btn m-1 bg-white text-black border border-gray-300 shadow-sm w-36">
+            {sortType.includes("high") ? "High → Low" : "Low → High"}
           </div>
           <ul
             tabIndex={0}
-            className="dropdown-content bg-white rounded-box z-1 w-full p-2 shadow-sm cursor-pointer border border-gray-200">
+            className="dropdown-content bg-white rounded-box  w-36 z-1 p-2 shadow-sm cursor-pointer border border-gray-200">
             <li
               className="p-2 hover:bg-gray-100"
-              onClick={() => handleSort("size")}>
-              Sort by Size
+              onClick={() => handleSort("size-low")}>
+              Low to High
             </li>
             <li
               className="p-2 hover:bg-gray-100"
-              onClick={() => handleSort("name")}>
-              Sort by Name
+              onClick={() => handleSort("size-high")}>
+              High to Low
             </li>
           </ul>
         </div>
@@ -94,7 +93,7 @@ const InstalledApps = () => {
                       alt=""
                     />
                     <p className="text-md text-green-600">
-                      {app.downloads / 100000}M
+                      {(app.downloads / 100000).toFixed(1)}M
                     </p>
                   </div>
                   <div className="flex items-center gap-1">

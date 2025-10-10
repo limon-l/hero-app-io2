@@ -1,13 +1,16 @@
-import React from "react";
+import React, { Suspense } from "react";
 import Navbar from "../../components/Header/Navbar";
 import { Outlet } from "react-router";
 import Footer from "../../components/Footer/footer";
+import LoadingSpinner from "../LoadingSpinner/LoadingSpinner";
 
 const Root = () => {
   return (
     <div>
       <Navbar></Navbar>
-      <Outlet></Outlet>
+      <Suspense fallback={<LoadingSpinner></LoadingSpinner>}>
+        <Outlet></Outlet>
+      </Suspense>
       <Footer></Footer>
     </div>
   );

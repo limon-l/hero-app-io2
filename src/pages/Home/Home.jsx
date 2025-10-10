@@ -4,6 +4,7 @@ import Hero from "../Hero/Hero";
 import Appps from "../Appps/Appps";
 import { Suspense } from "react";
 import { useLoaderData } from "react-router";
+import LoadingSpinner from "../LoadingSpinner/LoadingSpinner";
 
 const Home = () => {
   const data = useLoaderData();
@@ -12,8 +13,7 @@ const Home = () => {
     <div>
       <Hero></Hero>
       <Banner></Banner>
-      <Suspense
-        fallback={<p className="text-center mt-10">Loading Data....</p>}>
+      <Suspense fallback={<LoadingSpinner></LoadingSpinner>}>
         <Appps data={data} limit={8}></Appps>
       </Suspense>
     </div>
