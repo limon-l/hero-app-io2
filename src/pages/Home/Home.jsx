@@ -14,7 +14,7 @@ const Home = () => {
       <Banner></Banner>
       <Suspense
         fallback={<p className="text-center mt-10">Loading Data....</p>}>
-        <Appps data={data}></Appps>
+        <Appps data={data} limit={8}></Appps>
       </Suspense>
     </div>
   );
