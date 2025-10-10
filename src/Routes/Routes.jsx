@@ -19,7 +19,7 @@ export const router = createBrowserRouter([
       {
         index: true,
         path: "/",
-        loader: () => fetch("./apps.json"),
+        loader: () => fetch("/apps.json"),
         Component: Home,
       },
       {
@@ -33,7 +33,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/allapps",
-        loader: () => fetch("./apps.json"),
+        loader: () => fetch("/apps.json"),
         Component: AllApps,
       },
     ],

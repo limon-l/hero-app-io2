@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "../../components/Header/Navbar";
-import Footer from "../../components/Footer/footer";
+import Footer from "../../components/FooterF/footer";
 import { Link } from "react-router";
 
 const ErrorPage = () => {
@@ -27,7 +27,7 @@ const ErrorPage = () => {
         </Link>
       </div>
 
-      <Footer />
+      <Footer></Footer>
     </div>
   );
 };

@@ -11,10 +11,8 @@ const AppDetails = () => {
   return (
     <div className="my-10">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
-        {/* App detail content */}
         <AppDetail app={app} />
 
-        {/* Back button */}
         <div className="flex justify-center md:justify-start mt-6">
           <Link
             to="/allapps"
