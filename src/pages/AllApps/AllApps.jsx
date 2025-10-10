@@ -27,7 +27,7 @@ const AllApps = () => {
   }, [apps, query]);
 
   return (
-    <div className="px-20 mb-20">
+    <div className="px-6 md:px-20 mb-20">
       <h1 className="text-5xl font-bold text-center mb-4 mt-20">
         Our All Applications
       </h1>
@@ -35,7 +35,7 @@ const AllApps = () => {
         Explore All Apps on the Market developed by us. We code for Millions
       </p>
 
-      <div className="my-4 flex justify-between items-center">
+      <div className="my-4 flex flex-col-reverse md:flex-row justify-between items-center">
         <p className="font-bold text-lg">({filteredApps.length}) Apps Found</p>
 
         <label className="input bg-gray-200 flex items-center gap-2 px-3 py-2 rounded-md">
@@ -63,8 +63,7 @@ const AllApps = () => {
           {query && (
             <button
               onClick={() => setQuery("")}
-              className="text-sm text-slate-600 hover:text-slate-800"
-              aria-label="Clear search">
+              className="text-sm text-slate-600 hover:text-slate-800">
               Clear
             </button>
           )}

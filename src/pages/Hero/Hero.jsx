@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <div className="text-center px-20 pt-20 max-w-[1200px] mx-auto">
       <div>
-        <h1 className="text-7xl font-extrabold text-[#001931] mb-4">
+        <h1 className="text-xl md:text-7xl font-extrabold text-[#001931] mb-4">
           We Build
           <br />{" "}
           <span className="bg-gradient-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">

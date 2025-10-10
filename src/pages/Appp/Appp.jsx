@@ -5,7 +5,7 @@ const Appp = ({ singleApp }) => {
     <Link to={`/appdetails/${singleApp.id}`}>
       <div className="rounded-lg p-4 shadow-lg hover:shadow-2xl transition duration-300">
         <img
-          className="w-full h-[312px] object-cover rounded-lg mb-4"
+          className="w-80 md:w-full h-48 md:h-[230px] object-cover rounded-lg mb-4"
           src={singleApp.image}
           alt={singleApp.title}
         />

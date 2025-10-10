@@ -6,7 +6,7 @@ const Appps = ({ data = [], limit = 8 }) => {
   const visible = Array.isArray(data) ? data.slice(0, limit) : [];
 
   return (
-    <div className="px-20 mb-20">
+    <div className="px-6 md:px-20 mb-4 md:mb-20">
       <h1 className="text-5xl font-bold text-center mb-4">Trending Apps</h1>
       <p className="text-center text-lg text-[rgba(0,0,0,0.5)]">
         Explore All Trending Apps on the Market developed by us
