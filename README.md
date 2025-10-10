@@ -7,7 +7,7 @@ It is designed following best UI/UX practices and works smoothly across all devi
 
 ## 🌐 Live Demo
 
-🔗 [Deployed Link (Netlify)](______)
+🔗 [Deployed Link (Netlify)](https://meek-salamander-5dbc89.netlify.app/)
 🔗 [Deployed Link (Github)](https://limon-l.github.io/hero-app-io2/)
 
 ## 🧭 Navigation
