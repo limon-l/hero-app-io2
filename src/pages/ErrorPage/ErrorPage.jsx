@@ -2,6 +2,7 @@ import React from "react";
 import Navbar from "../../components/Header/Navbar";
 import Footer from "../../components/FooterF/footer";
 import { Link } from "react-router";
+import error from "../../assets/error-404.png";
 
 const ErrorPage = () => {
   return (
@@ -11,7 +12,7 @@ const ErrorPage = () => {
       <div className="flex flex-col justify-center items-center flex-grow py-10 px-4 text-center">
         <img
           className="w-[280px] sm:w-[400px] md:w-[500px] mb-6"
-          src="/src/assets/error-404.png"
+          src={error}
           alt="404 Not Found"
         />
         <h2 className="text-2xl sm:text-3xl md:text-5xl font-semibold mb-3">

@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { getStoredApps, removeFromStored } from "../../utility/addToList";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import downloadIcon from "../../assets/icon-downloads.png";
+import rating from "../../assets/icon-ratings.png";
 
 const LoadSpinner = () => (
   <div className="flex justify-center items-center py-10">
@@ -104,21 +106,13 @@ const InstalledApps = () => {
                   </h1>
                   <div className="flex flex-wrap gap-4">
                     <div className="flex items-center gap-1 bg-gray-200 px-2.5 py-1.5 rounded-lg">
-                      <img
-                        className="w-4 h-4"
-                        src="/src/assets/icon-downloads.png"
-                        alt=""
-                      />
+                      <img className="w-4 h-4" src={downloadIcon} alt="" />
                       <p className="text-md text-green-600">
                         {(app.downloads / 100000).toFixed(1)}M
                       </p>
                     </div>
                     <div className="flex items-center gap-1 bg-orange-100 px-2.5 py-1.5 rounded-lg">
-                      <img
-                        className="w-4 h-4"
-                        src="/src/assets/icon-ratings.png"
-                        alt=""
-                      />
+                      <img className="w-4 h-4" src={rating} alt="" />
                       <p className="text-orange-400 text-md">{app.ratingAvg}</p>
                     </div>
                     <div className="flex items-center gap-1 bg-gray-100 px-2.5 py-1.5 rounded-lg">

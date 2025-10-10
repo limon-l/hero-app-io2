@@ -1,5 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router";
+import logo from "../../assets/logo.png";
 
 const Navbar = () => {
   const activeClass =
@@ -36,9 +37,7 @@ const Navbar = () => {
   return (
     <nav className="shadow-md bg-white sticky top-0 z-50">
       <div className="navbar max-w-[1200px] mx-auto py-3 px-4">
-        {/* ---------- Left: Brand + Dropdown ---------- */}
         <div className="navbar-start flex items-center gap-2">
-          {/* Mobile Menu Button */}
           <div className="dropdown lg:hidden">
             <div
               tabIndex={0}
@@ -65,13 +64,8 @@ const Navbar = () => {
             </ul>
           </div>
 
-          {/* Logo + Brand */}
           <div className="flex items-center gap-2">
-            <img
-              className="w-[36px] sm:w-[40px]"
-              src="/src/assets/logo.png"
-              alt="logo"
-            />
+            <img className="w-[36px] sm:w-[40px]" src={logo} alt="logo" />
             <NavLink
               to="/"
               className="text-lg sm:text-xl font-bold bg-gradient-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
@@ -80,14 +74,12 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* ---------- Center: Navigation Links ---------- */}
         <div className="navbar-center hidden lg:flex">
           <ul className="menu gap-8 menu-horizontal px-1 text-black text-base">
             {links}
           </ul>
         </div>
 
-        {/* ---------- Right: Button ---------- */}
         <div className="navbar-end">
           <a
             href="https://github.com/limon-l"

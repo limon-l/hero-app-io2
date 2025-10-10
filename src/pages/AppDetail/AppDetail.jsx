@@ -2,6 +2,9 @@ import React, { useEffect, useMemo, useState } from "react";
 import { addToStored, getStoredApps } from "../../utility/addToList";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import downloadIcon from "../../assets/icon-downloads.png";
+import rating from "../../assets/icon-ratings.png";
+import review from "../../assets/icon-review.png";
 import {
   Bar,
   ResponsiveContainer,
@@ -101,7 +104,7 @@ function AppDetail({ app }) {
             <div className="text-center md:text-left">
               <img
                 className="w-7 mx-auto md:mx-0"
-                src="/src/assets/icon-downloads.png"
+                src={downloadIcon}
                 alt="Downloads"
               />
               <p className="text-gray-500 text-sm my-2">Downloads</p>
@@ -111,7 +114,7 @@ function AppDetail({ app }) {
             <div className="text-center md:text-left">
               <img
                 className="w-7 mx-auto md:mx-0"
-                src="/src/assets/icon-ratings.png"
+                src={rating}
                 alt="Average rating"
               />
               <p className="text-gray-500 text-sm my-2">Average Ratings</p>
@@ -121,7 +124,7 @@ function AppDetail({ app }) {
             <div className="text-center md:text-left">
               <img
                 className="w-7 mx-auto md:mx-0"
-                src="/src/assets/icon-review.png"
+                src={review}
                 alt="Total reviews"
               />
               <p className="text-gray-500 text-sm my-2">Total Reviews</p>

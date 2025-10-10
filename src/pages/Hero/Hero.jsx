@@ -1,4 +1,7 @@
 import React from "react";
+import playStore from "../../assets/play-store.png";
+import appStore from "../../assets/app-store.png";
+import hero from "../../assets/hero.png";
 
 const Hero = () => {
   return (
@@ -22,29 +25,21 @@ const Hero = () => {
         <div className="flex flex-col md:flex-row gap-4 mx-auto justify-center mb-10">
           <a target="_blank" href="https://play.google.com/store/games?hl=en">
             <button className="btn flex bg-white border-gray-200 shadow-sm text-black px-5 py-6 font-semibold text-xl">
-              <img
-                className="w-8"
-                src="/src/assets/play-store.png"
-                alt="G-play-store"
-              />
+              <img className="w-8" src={playStore} alt="G-play-store" />
               Play Store
             </button>
           </a>
 
           <a target="_blank" href="https://www.apple.com/app-store/">
             <button className="btn flex bg-white border-gray-200 shadow-sm text-black px-6 py-6 font-semibold text-xl">
-              <img
-                className="w-8"
-                src="/src/assets/app-store.png"
-                alt="G-play-store"
-              />
+              <img className="w-8" src={appStore} alt="G-play-store" />
               App Store
             </button>
           </a>
         </div>
       </div>
       <div className="flex justify-center">
-        <img src="/src/assets/hero.png" alt="" />
+        <img src={hero} alt="" />
       </div>
     </div>
   );

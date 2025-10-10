@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router";
 import LoadingSpinner from "../LoadingSpinner/LoadingSpinner";
+import downloadIcon from "../../assets/icon-downloads.png";
+import rating from "../../assets/icon-ratings.png";
 
 const Appp = ({ singleApp }) => {
   const [isLoading, setIsLoading] = useState(true);
@@ -30,19 +32,11 @@ const Appp = ({ singleApp }) => {
 
         <div className="flex justify-between flex-wrap gap-3">
           <div className="flex gap-2 px-2.5 py-1.5 bg-gray-200 justify-center items-center rounded-lg text-sm sm:text-base">
-            <img
-              className="w-4 h-4"
-              src="/src/assets/icon-downloads.png"
-              alt="Downloads"
-            />
+            <img className="w-4 h-4" src={downloadIcon} alt="Downloads" />
             <p className="text-green-600">{singleApp.size}M</p>
           </div>
           <div className="flex gap-2 px-2.5 py-1.5 bg-orange-100 justify-center items-center rounded-lg text-sm sm:text-base">
-            <img
-              className="w-4 h-4"
-              src="/src/assets/icon-ratings.png"
-              alt="Rating"
-            />
+            <img className="w-4 h-4" src={rating} alt="Rating" />
             <p className="text-orange-600">{singleApp.ratingAvg}</p>
           </div>
         </div>
