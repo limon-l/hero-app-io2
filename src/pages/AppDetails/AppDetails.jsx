@@ -10,13 +10,19 @@ const AppDetails = () => {
 
   return (
     <div className="my-10">
-      <div className="max-w-[1200px] mx-auto p-6">
-        <AppDetail app={app}></AppDetail>
-        <Link
-          to="/allapps"
-          className="inline-block mt-6 bg-blue-600 text-white px-5 py-2 rounded-lg">
-          ⬅ Back to All Apps
-        </Link>
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
+        {/* App detail content */}
+        <AppDetail app={app} />
+
+        {/* Back button */}
+        <div className="flex justify-center md:justify-start mt-6">
+          <Link
+            to="/allapps"
+            className="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg 
+                       hover:bg-blue-700 transition text-sm sm:text-base">
+            ⬅ Back to All Apps
+          </Link>
+        </div>
       </div>
     </div>
   );

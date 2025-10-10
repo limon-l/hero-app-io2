@@ -2,9 +2,11 @@ import React from "react";
 
 const LoadingSpinner = () => {
   return (
-    <div className="flex flex-col items-center justify-center h-[70vh] space-y-4">
-      <div className="w-12 h-12 border-4 border-purple-400 border-t-transparent rounded-full animate-spin"></div>
-      <h1 className="text-2xl font-semibold text-gray-600">Loading data...</h1>
+    <div className="flex justify-center items-center mt-20">
+      <div className="w-12 h-12 border-4 border-[#9F62F2]/40 border-t-[#632EE3] rounded-full animate-spin"></div>
+      <p className="ml-3 text-lg font-semibold text-[#632EE3]">
+        Loading data...
+      </p>
     </div>
   );
 };

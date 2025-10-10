@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <div className="text-center px-20 pt-20 max-w-[1200px] mx-auto">
       <div>
-        <h1 className="text-xl md:text-7xl font-extrabold text-[#001931] mb-4">
+        <h1 className="text-4xl md:text-7xl font-extrabold text-[#001931] mb-4">
           We Build
           <br />{" "}
           <span className="bg-gradient-to-br from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
@@ -19,7 +19,7 @@ const Hero = () => {
           Our goal is to turn your ideas into digital experiences that truly
           make an impact.
         </p>
-        <div className="flex gap-4 justify-center mb-10">
+        <div className="flex flex-col md:flex-row gap-4 mx-auto justify-center mb-10">
           <a target="_blank" href="https://play.google.com/store/games?hl=en">
             <button className="btn flex bg-white border-gray-200 shadow-sm text-black px-5 py-6 font-semibold text-xl">
               <img

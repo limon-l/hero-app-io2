@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { addToStored, getStoredApps } from "../../utility/addToList";
-import { ToastContainer } from "react-toastify";
+import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import {
   Bar,
@@ -22,8 +22,21 @@ const RatingsTooltip = ({ active, payload, label }) => {
   );
 };
 
+const useIsSmall = () => {
+  const [isSmall, setIsSmall] = useState(() =>
+    typeof window !== "undefined" ? window.innerWidth < 640 : false
+  );
+  useEffect(() => {
+    const onResize = () => setIsSmall(window.innerWidth < 640);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+  return isSmall;
+};
+
 function AppDetail({ app }) {
   const [installed, setInstalled] = useState(false);
+  const isSmall = useIsSmall();
 
   useEffect(() => {
     const installedApps = getStoredApps();
@@ -35,6 +48,7 @@ function AppDetail({ app }) {
     if (!installed) {
       addToStored(app);
       setInstalled(true);
+      toast.success("Installed successfully!");
     }
   };
 
@@ -43,57 +57,86 @@ function AppDetail({ app }) {
     return [...list].reverse().map((r) => ({ name: r.name, count: r.count }));
   }, [app?.ratings]);
 
-  const axisMax = 12000;
-  const ticks = [0, 3000, 6000, 9000, 12000];
+  const xMax = useMemo(() => {
+    const max = Math.max(0, ...ratingsData.map((d) => d.count));
+    const step = 1000;
+    return Math.ceil(max / step) * step || step;
+  }, [ratingsData]);
+
+  const ticks = useMemo(() => {
+    const parts = 4;
+    const step = xMax / parts;
+    return Array.from({ length: parts + 1 }, (_, i) => Math.round(i * step));
+  }, [xMax]);
+
+  const formatK = (v) => (v >= 1000 ? `${v / 1000}k` : v);
+
+  const tickFontSize = isSmall ? 10 : 12;
+  const yAxisWidth = isSmall ? 56 : 64;
+  const barSize = isSmall ? 14 : 18;
 
   return (
-    <div>
-      <ToastContainer position="top-right" autoClose={1500} />
+    <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+      <ToastContainer position="top-right" autoClose={1000} />
 
-      <div className="flex flex-col md:flex-row gap-6 items-center border-b pb-6">
+      <div className="flex flex-col md:flex-row gap-6 items-center md:items-start border-b pb-6">
         <img
           src={app.image}
           alt={app.title}
-          className="w-[250px] h-[230px] rounded-sm shadow-md object-cover"
+          className="w-40 h-36 sm:w-56 sm:h-52 md:w-[250px] md:h-[230px] rounded-sm shadow-md object-cover"
         />
 
-        <div className="flex-1">
-          <h2 className="text-2xl font-bold mb-1">{app.title}</h2>
-          <p className="text-gray-600 mb-4">
+        <div className="flex-1 min-w-0">
+          <h2 className="text-2xl font-bold mb-1 text-center md:text-left">
+            {app.title}
+          </h2>
+          <p className="text-gray-600 mb-4 text-center md:text-left">
             Developed by{" "}
             <span className="text-indigo-600 font-medium">
               {app.companyName}
             </span>
           </p>
 
-          <div className="flex flex-wrap gap-8">
-            <div>
+          <div className="flex flex-wrap gap-6 sm:gap-8 justify-center md:justify-start">
+            <div className="text-center md:text-left">
               <img
-                className="w-7"
+                className="w-7 mx-auto md:mx-0"
                 src="/src/assets/icon-downloads.png"
-                alt=""
+                alt="Downloads"
               />
               <p className="text-gray-500 text-sm my-2">Downloads</p>
-              <p className="font-bold text-lg">{app.downloads}</p>
+              <p className="font-bold text-lg">
+                {app.downloads.toLocaleString()}
+              </p>
             </div>
 
-            <div>
-              <img className="w-7" src="/src/assets/icon-ratings.png" alt="" />
+            <div className="text-center md:text-left">
+              <img
+                className="w-7 mx-auto md:mx-0"
+                src="/src/assets/icon-ratings.png"
+                alt="Average rating"
+              />
               <p className="text-gray-500 text-sm my-2">Average Ratings</p>
               <p className="font-bold text-lg">{app.ratingAvg}</p>
             </div>
 
-            <div>
-              <img className="w-7" src="/src/assets/icon-review.png" alt="" />
+            <div className="text-center md:text-left">
+              <img
+                className="w-7 mx-auto md:mx-0"
+                src="/src/assets/icon-review.png"
+                alt="Total reviews"
+              />
               <p className="text-gray-500 text-sm my-2">Total Reviews</p>
-              <p className="font-bold text-lg">{app.reviews}</p>
+              <p className="font-bold text-lg">
+                {app.reviews.toLocaleString()}
+              </p>
             </div>
           </div>
 
           <button
             onClick={handleInstall}
             disabled={installed}
-            className={`mt-4 px-6 py-2 rounded-lg font-semibold transition cursor-pointer ${
+            className={`mt-4 px-6 py-2 rounded-lg font-semibold transition cursor-pointer w-full sm:w-auto ${
               installed
                 ? "bg-gray-400 text-white cursor-not-allowed"
                 : "bg-green-500 hover:bg-green-600 text-white"
@@ -106,7 +149,7 @@ function AppDetail({ app }) {
       <div className="mt-6 border-b pb-6">
         <h3 className="text-lg font-semibold mb-3">Ratings</h3>
 
-        <div className="w-full h-64">
+        <div className="w-full h-52 sm:h-64">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart
               data={ratingsData}
@@ -114,19 +157,20 @@ function AppDetail({ app }) {
               margin={{ top: 8, right: 16, left: 8, bottom: 8 }}
               barCategoryGap={10}>
               <CartesianGrid strokeDasharray="3 3" vertical={false} />
+
               <XAxis
                 type="number"
-                domain={[0, axisMax]}
+                domain={[0, xMax]}
                 ticks={ticks}
-                tick={{ fill: "#6b7280", fontSize: 12 }}
+                tick={{ fill: "#6b7280", fontSize: tickFontSize }}
                 axisLine={{ stroke: "#e5e7eb" }}
-                tickFormatter={(v) => v.toLocaleString()}
+                tickFormatter={formatK}
               />
               <YAxis
                 type="category"
                 dataKey="name"
-                tick={{ fill: "#6b7280", fontSize: 12 }}
-                width={60}
+                tick={{ fill: "#6b7280", fontSize: tickFontSize }}
+                width={yAxisWidth}
                 axisLine={false}
               />
               <Tooltip
@@ -137,7 +181,7 @@ function AppDetail({ app }) {
                 dataKey="count"
                 fill="#f97316"
                 radius={[4, 4, 4, 4]}
-                barSize={18}
+                barSize={barSize}
               />
             </BarChart>
           </ResponsiveContainer>
@@ -146,7 +190,9 @@ function AppDetail({ app }) {
 
       <div className="mt-6">
         <h3 className="text-lg font-semibold mb-2">Description</h3>
-        <p className="text-gray-700 leading-relaxed">{app.longDescription}</p>
+        <p className="text-gray-700 leading-relaxed">
+          {app.longDescription ?? app.description}
+        </p>
       </div>
     </div>
   );
