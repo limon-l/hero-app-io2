@@ -1,12 +1,17 @@
 import React from "react";
 import { useLoaderData, useParams, Link } from "react-router";
 import AppDetail from "../AppDetail/AppDetail";
+import AppNotFound from "../AppNotFound/AppNotFound";
 
 const AppDetails = () => {
   const apps = useLoaderData();
   const { id } = useParams();
 
   const app = apps.find((app) => app.id.toString() === id);
+
+  if (!app) {
+    return <AppNotFound />;
+  }
 
   return (
     <div className="my-10">
